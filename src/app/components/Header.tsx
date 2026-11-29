@@ -193,7 +193,7 @@ function HeaderContent() {
         aria-hidden={!isMobileMenuOpen}
         className={clsx(
           "fixed top-3 right-3 bottom-3 z-[60] flex w-[min(16rem,70vw)] flex-col overflow-hidden rounded-[28px] border border-white/90 bg-white/95 p-5 shadow-[0_8px_40px_rgba(41,40,93,0.18)] backdrop-blur-md transition-transform duration-300 ease-out lg:hidden",
-          isMobileMenuOpen ? "translate-x-0" : "pointer-events-none translate-x-[calc(100%+0.75rem)]"
+          isMobileMenuOpen ? "translate-x-0" : "pointer-events-none translate-x-[calc(100%+4rem)]"
         )}
       >
         {isMobileMenuOpen && (

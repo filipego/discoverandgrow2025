@@ -15,6 +15,8 @@ Update this file after every meaningful application implementation change. Docum
 
 **Recent UI fix:** The mobile What We Do category carousel now uses the full content width, hides the side arrows, shows a clipped partial next card as the swipe affordance, and lets each card fit its own content; tablet/desktop slider behavior remains unchanged.
 
+**Recent UI fix:** The closed mobile navigation drawer now parks 4rem past the right edge instead of 0.75rem, so its 40px shadow no longer bleeds a gray fade along the right edge of every mobile page; the open drawer's look and slide animation are unchanged.
+
 ---
 
 ## Project Foundation
